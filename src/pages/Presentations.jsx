@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { projects } from '../data/manifest'
-import VideoPlayer from '../components/VideoPlayer'
+import YouTubePlayer from '../components/YouTubePlayer'
 import LanguageSelector from '../components/LanguageSelector'
 import styles from './Presentations.module.css'
 
@@ -102,7 +102,7 @@ function PresentationBlock({ project, index }) {
                 />
               )}
             </div>
-            <VideoPlayer video={activeVideo} />
+            <YouTubePlayer video={activeVideo} />
           </div>
         )}
 
@@ -111,7 +111,7 @@ function PresentationBlock({ project, index }) {
           <div className={styles.videoSection}>
             <h3 className={styles.sectionLabel}>Application Demonstration</h3>
             {demoVideos.map(v => (
-              <VideoPlayer key={v.id} video={v} />
+              <YouTubePlayer key={v.id} video={v} />
             ))}
           </div>
         )}

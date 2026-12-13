@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import VideoPlayer from './VideoPlayer'
-import LanguageSelector from './LanguageSelector'
-import DocumentCard from './DocumentCard'
+import YouTubePlayer from '../components/YouTubePlayer'
+import LanguageSelector from '../components/LanguageSelector'
+import DocumentCard from '../components/DocumentCard'
 import styles from './ProjectSection.module.css'
 
 export default function ProjectSection({ project, showVideos = true, showDocs = true }) {
@@ -47,13 +47,13 @@ export default function ProjectSection({ project, showVideos = true, showDocs = 
             </div>
 
             {/* Main player */}
-            <VideoPlayer video={activeVideo} projectTitle={project.title} />
+            <YouTubePlayer video={activeVideo} projectTitle={project.title} />
 
             {/* Demo video if exists */}
             {demoVideos.map(v => (
               <div key={v.id} className={styles.demoBlock}>
                 <h3 className={styles.blockTitle}>Application Demonstration</h3>
-                <VideoPlayer video={v} projectTitle={project.title} />
+                <YouTubePlayer video={v} projectTitle={project.title} />
               </div>
             ))}
           </div>

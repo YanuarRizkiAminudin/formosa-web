@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { projects } from '../data/manifest'
-import VideoPlayer from '../components/VideoPlayer'
+import YouTubePlayer from '../components/YouTubePlayer'
 import DocumentCard from '../components/DocumentCard'
 import styles from './Application.module.css'
 
@@ -8,7 +8,7 @@ export default function Application() {
   const project = projects.find(p => p.id === 'interfacescan')
   if (!project) return null
 
-  const demoVideo = project.videos.find(v => v.isDemo)
+  const demoVideo  = project.videos.find(v => v.isDemo)
   const presVideos = project.videos.filter(v => !v.isDemo)
   const [activePresId, setActivePresId] = useState(presVideos[0]?.id ?? null)
   const activePres = presVideos.find(v => v.id === activePresId) ?? presVideos[0]
@@ -45,13 +45,12 @@ export default function Application() {
                 <div>
                   <p className={styles.apkName}>{apk.title}</p>
                   <div className={styles.apkMeta}>
-                    {apk.version && <span>Version {apk.version}</span>}
-                    {apk.sizeMB  && <><span>·</span><span>{apk.sizeMB} MB</span></>}
+                    {apk.version    && <span>Version {apk.version}</span>}
+                    {apk.sizeMB     && <><span>·</span><span>{apk.sizeMB} MB</span></>}
                     {apk.minAndroid && <><span>·</span><span>Android {apk.minAndroid}+</span></>}
                   </div>
                   <p className={styles.apkNote}>
-                    This APK is for Android devices only.
-                    It cannot be installed on iOS or desktop operating systems.
+                    This APK is for Android devices only. It cannot be installed on iOS or desktop.
                   </p>
                 </div>
               </div>
@@ -61,20 +60,18 @@ export default function Application() {
                 className={styles.apkDownloadBtn}
                 aria-label="Download InterfaceScan Android APK"
               >
-                <span aria-hidden="true">↓</span>
-                Download Android APK
+                ↓ Download Android APK
               </a>
             </div>
           ) : (
             <div className={styles.apkUnavailable} role="status">
-              <div className={styles.apkUnavailIcon} aria-hidden="true">⚠️</div>
+              <span className={styles.apkUnavailIcon} aria-hidden="true">⚠️</span>
               <div>
-                <p className={styles.apkUnavailTitle}>APK not yet available</p>
+                <p className={styles.apkUnavailTitle}>APK belum tersedia</p>
                 <p className={styles.apkUnavailDesc}>
-                  The Android application package has not been supplied yet.
-                  When available, the APK will be placed at{' '}
-                  <code>public/documents/InterfaceScan.apk</code> and
-                  this download will be activated.
+                  File APK belum disupply. Ketika sudah siap, taruh{' '}
+                  <code>InterfaceScan.apk</code> di folder{' '}
+                  <code>public/documents/</code> untuk mengaktifkan download ini.
                 </p>
               </div>
             </div>
@@ -86,9 +83,9 @@ export default function Application() {
           <section className={styles.videoSection} aria-labelledby="demo-heading">
             <h2 id="demo-heading" className={styles.sectionTitle}>Application Demonstration</h2>
             <p className={styles.sectionDesc}>
-              A screen recording demonstrating the InterfaceScan application in use.
+              Screen recording demonstrating the InterfaceScan application in use.
             </p>
-            <VideoPlayer video={demoVideo} projectTitle="InterfaceScan" />
+            <YouTubePlayer video={demoVideo} projectTitle="InterfaceScan" />
           </section>
         )}
 
@@ -113,16 +110,16 @@ export default function Application() {
                 ))}
               </div>
             </div>
-            {activePres && <VideoPlayer video={activePres} projectTitle="InterfaceScan" />}
+            {activePres && <YouTubePlayer video={activePres} projectTitle="InterfaceScan" />}
           </section>
         )}
 
         {/* ── Documents ─────────────────────────────────── */}
         {project.documents?.length > 0 && (
           <section className={styles.docsSection} aria-labelledby="docs-heading">
-            <h2 id="docs-heading" className={styles.sectionTitle}>Reports & Presentation Materials</h2>
+            <h2 id="docs-heading" className={styles.sectionTitle}>Reports & Presentation Slides</h2>
             <p className={styles.sectionDesc}>
-              Final report, presentation slides, and presentation scripts in both languages.
+              Final academic report and presentation slide decks in English and Mandarin.
             </p>
             <div className={styles.docGrid}>
               {project.documents.map(doc => (

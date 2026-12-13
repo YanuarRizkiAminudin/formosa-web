@@ -13,13 +13,6 @@ export const student = {
   email: null, // Add if authorized
 }
 
-/**
- * Video path base — files served from public/videos/
- * On Vercel production these must be hosted externally (see MISSING_ASSETS).
- * Replace VIDEO_BASE_URL with your CDN/cloud URL after uploading.
- */
-export const VIDEO_BASE_URL = '/videos'
-
 export const projects = [
   {
     id: 'introduction',
@@ -36,8 +29,8 @@ export const projects = [
         language: 'English',
         languageCode: 'en',
         filename: 'Recording_PresentationEngglish_Introdution.mp4',
+        youtubeId: null, // Paste YouTube video ID here e.g. 'dQw4w9WgXcQ'
         sizeMB: 23.5,
-        available: true,
       },
       {
         id: 'intro-zh',
@@ -45,24 +38,14 @@ export const projects = [
         language: 'Mandarin',
         languageCode: 'zh',
         filename: 'Recording_PresentationMandarin_Introdution.mp4',
+        youtubeId: null,
         sizeMB: 27.9,
-        available: true,
       },
     ],
     documents: [
       {
-        id: 'intro-script-pdf',
-        title: 'Introduction Script',
-        type: 'PDF',
-        language: 'English',
-        path: '/documents/Introduction_Script.pdf',
-        sizeMB: 0.4,
-        available: true,
-        action: 'download',
-      },
-      {
         id: 'intro-pptx',
-        title: 'Introduction Presentation',
+        title: 'Introduction Presentation Slides',
         type: 'PPTX',
         language: 'English',
         path: '/documents/Introduction_Presentation.pptx',
@@ -87,8 +70,8 @@ export const projects = [
         language: 'English',
         languageCode: 'en',
         filename: 'Recording_PresentationEngglish_Principle.mp4',
+        youtubeId: null,
         sizeMB: 213.4,
-        available: true,
       },
       {
         id: 'ud-zh',
@@ -96,21 +79,11 @@ export const projects = [
         language: 'Mandarin',
         languageCode: 'zh',
         filename: 'Recording_PresentationMandarin_Principle.mp4',
+        youtubeId: null,
         sizeMB: 59.4,
-        available: true,
       },
     ],
     documents: [
-      {
-        id: 'ud-script-pdf',
-        title: 'Universal Design Script',
-        type: 'PDF',
-        language: 'English / 中文',
-        path: '/documents/UniversalDesign_Script.pdf',
-        sizeMB: 0.4,
-        available: true,
-        action: 'download',
-      },
       {
         id: 'ud-pptx-en',
         title: 'Universal Design Presentation (English)',
@@ -149,8 +122,8 @@ export const projects = [
         language: 'Demo',
         languageCode: 'demo',
         filename: 'Recording_Apps_InterfaceScanner.mp4',
+        youtubeId: null,
         sizeMB: 211.9,
-        available: true,
         isDemo: true,
       },
       {
@@ -159,8 +132,8 @@ export const projects = [
         language: 'English',
         languageCode: 'en',
         filename: 'Recording_PresentationEngglish_interfaceScanner.mp4',
+        youtubeId: null,
         sizeMB: 271.5,
-        available: true,
       },
       {
         id: 'iscan-zh',
@@ -168,8 +141,8 @@ export const projects = [
         language: 'Mandarin',
         languageCode: 'zh',
         filename: 'Recording_PresentationMandarin_interfaceScanner.mp4',
+        youtubeId: null,
         sizeMB: 175.3,
-        available: true,
       },
     ],
     documents: [
@@ -183,26 +156,6 @@ export const projects = [
         available: true,
         action: 'preview',
         isFinalReport: true,
-      },
-      {
-        id: 'iscan-script-en-pdf',
-        title: 'Presentation Script (English)',
-        type: 'PDF',
-        language: 'English',
-        path: '/documents/InterfaceScan_Script_English.pdf',
-        sizeMB: 0.2,
-        available: true,
-        action: 'download',
-      },
-      {
-        id: 'iscan-script-zh-pdf',
-        title: 'Presentation Script (Mandarin)',
-        type: 'PDF',
-        language: 'Traditional Chinese',
-        path: '/documents/InterfaceScan_Script_Mandarin.pdf',
-        sizeMB: 0.2,
-        available: true,
-        action: 'download',
       },
       {
         id: 'iscan-pptx-en',
