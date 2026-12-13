@@ -50,13 +50,15 @@ export default function Application() {
                     {apk.minAndroid && <><span>·</span><span>Android {apk.minAndroid}+</span></>}
                   </div>
                   <p className={styles.apkNote}>
-                    This APK is for Android devices only. It cannot be installed on iOS or desktop.
+                    For Android devices only. File size 277 MB — download may take a few minutes depending on connection speed.
+                    After download completes, tap the file to install.
                   </p>
                 </div>
               </div>
               <a
                 href={apk.path}
-                download={apk.filename}
+                target="_blank"
+                rel="noopener noreferrer"
                 className={styles.apkDownloadBtn}
                 aria-label="Download InterfaceScan Android APK"
               >

@@ -182,7 +182,7 @@ export const projects = [
       id: 'iscan-apk',
       title: 'InterfaceScan Android App',
       filename: 'app-debug.apk',
-      path: 'https://drive.google.com/uc?export=download&id=18eerX9t0YE7bSqiHu_-BG1tKWSoYPTHz',
+      path: 'https://drive.usercontent.google.com/download?id=18eerX9t0YE7bSqiHu_-BG1tKWSoYPTHz&export=download&confirm=t',
       available: true,
       version: 'Debug',
       sizeMB: 277.5,
