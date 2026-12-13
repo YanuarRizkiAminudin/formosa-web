@@ -181,24 +181,15 @@ export const projects = [
     apk: {
       id: 'iscan-apk',
       title: 'InterfaceScan Android App',
-      filename: 'InterfaceScan.apk',
-      path: '/documents/InterfaceScan.apk',
-      available: false, // APK not yet provided
-      version: null,
-      sizeMB: null,
-      minAndroid: null,
-      note: 'APK file not yet supplied. Place InterfaceScan.apk in public/documents/ to enable this download.',
+      filename: 'app-debug.apk',
+      path: 'https://drive.google.com/uc?export=download&id=18eerX9t0YE7bSqiHu_-BG1tKWSoYPTHz',
+      available: true,
+      version: 'Debug',
+      sizeMB: 277.5,
+      minAndroid: '5.0',
+      note: 'Hosted on Google Drive.',
     },
   },
 ]
 
-export const missingAssets = [
-  {
-    asset: 'InterfaceScan Android APK',
-    project: 'InterfaceScan',
-    expectedFilename: 'InterfaceScan.apk',
-    expectedLocation: 'public/documents/InterfaceScan.apk',
-    section: 'Application — Download Android APK',
-    action: 'Place the signed APK file in public/documents/ and set apk.available = true in src/data/manifest.js',
-  },
-]
+export const missingAssets = []
