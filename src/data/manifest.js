@@ -79,7 +79,7 @@ export const projects = [
         language: 'Mandarin',
         languageCode: 'zh',
         filename: 'Recording_PresentationMandarin_Principle.mp4',
-        youtubeId: 'O7sE3Yl-taI',
+        youtubeId: 'G7nys2-3ukA',
         sizeMB: 59.4,
       },
     ],
