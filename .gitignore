@@ -12,6 +12,17 @@ node_modules
 dist
 dist-ssr
 
+# Large video files — serve locally or via external host
+public/videos/
+
+# Large files in project root (originals — not for git)
+*.mp4
+*.docx
+*.wav
+
+# Misc
+link android studio.txt
+
 # Local env files
 .env
 .env.local
