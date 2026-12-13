@@ -29,7 +29,7 @@ export const projects = [
         language: 'English',
         languageCode: 'en',
         filename: 'Recording_PresentationEngglish_Introdution.mp4',
-        youtubeId: 'k-Xdfu-dcyc',
+        youtubeId: 'ugZrS9es_Mc',
         sizeMB: 23.5,
       },
       {
@@ -38,7 +38,7 @@ export const projects = [
         language: 'Mandarin',
         languageCode: 'zh',
         filename: 'Recording_PresentationMandarin_Introdution.mp4',
-        youtubeId: 'xvyuo3lMOBU',
+        youtubeId: 'asUYQhja_QM',
         sizeMB: 27.9,
       },
     ],

@@ -34,6 +34,9 @@ export default function YouTubePlayer({ video, projectTitle }) {
 
   const embedUrl = `https://www.youtube.com/embed/${video.youtubeId}?rel=0&modestbranding=1`
 
+  // Detect YouTube Shorts (portrait aspect ratio)
+  const isShorts = video.youtubeId === video.youtubeId && video.isShorts
+
   return (
     <div className={styles.player} role="region" aria-label={`Video: ${video.title}`}>
       <div className={styles.playerHeader}>
@@ -49,7 +52,7 @@ export default function YouTubePlayer({ video, projectTitle }) {
         {projectTitle && <p className={styles.playerProject}>{projectTitle}</p>}
       </div>
 
-      <div className={styles.videoWrapper}>
+      <div className={`${styles.videoWrapper} ${isShorts ? styles.videoWrapperPortrait : ''}`}>
         <iframe
           className={styles.iframe}
           src={embedUrl}

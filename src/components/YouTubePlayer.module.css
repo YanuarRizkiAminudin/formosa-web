@@ -43,11 +43,18 @@
   margin-top: var(--space-1);
 }
 
-/* iframe embed */
+/* iframe embed — landscape 16:9 */
 .videoWrapper {
   position: relative;
   aspect-ratio: 16 / 9;
   background: #000;
+}
+
+/* portrait 9:16 untuk Shorts */
+.videoWrapperPortrait {
+  aspect-ratio: 9 / 16;
+  max-height: 540px;
+  margin-inline: auto;
 }
 
 .iframe {
