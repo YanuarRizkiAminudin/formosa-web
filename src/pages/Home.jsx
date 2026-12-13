@@ -2,8 +2,6 @@ import { Link } from 'react-router-dom'
 import { student, projects } from '../data/manifest'
 import styles from './Home.module.css'
 
-const DELIVERABLE_ICONS = ['🎥', '📄', '📱', '📊']
-
 const quickLinks = [
   {
     to: '/presentations',
@@ -15,13 +13,13 @@ const quickLinks = [
     to: '/reports',
     icon: '📄',
     label: 'Read Reports',
-    desc: 'Final project report, scripts, and presentation materials',
+    desc: 'Final project report and presentation slide decks',
   },
   {
     to: '/application',
     icon: '📱',
     label: 'InterfaceScan App',
-    desc: 'App demonstration, documentation, and Android APK',
+    desc: 'App demonstration, final report, and Android APK download',
   },
   {
     to: '/about',

@@ -15,7 +15,7 @@ export default function Reports() {
         <div className={styles.pageHeader}>
           <h1 className={styles.pageTitle}>Reports & Documents</h1>
           <p className={styles.pageDesc}>
-            Presentation scripts, slide decks, and the InterfaceScan final academic report.
+            Presentation slide decks and the InterfaceScan final academic report.
             PDF files can be opened in-browser or downloaded. PPTX files download directly.
           </p>
         </div>

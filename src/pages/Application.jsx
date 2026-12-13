@@ -45,12 +45,11 @@ export default function Application() {
                 <div>
                   <p className={styles.apkName}>{apk.title}</p>
                   <div className={styles.apkMeta}>
-                    {apk.version    && <span>Version {apk.version}</span>}
-                    {apk.sizeMB     && <><span>·</span><span>{apk.sizeMB} MB</span></>}
+                    {apk.sizeMB     && <span>{apk.sizeMB} MB</span>}
                     {apk.minAndroid && <><span>·</span><span>Android {apk.minAndroid}+</span></>}
                   </div>
                   <p className={styles.apkNote}>
-                    For Android devices only. File size 277 MB — download may take a few minutes depending on connection speed.
+                    For Android devices only. File size 277 MB — download may take a few minutes.
                     After download completes, tap the file to install.
                   </p>
                 </div>

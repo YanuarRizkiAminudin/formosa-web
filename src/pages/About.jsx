@@ -121,7 +121,7 @@ export default function About() {
           ))}
         </section>
 
-        {/* ── Missing Assets ───────────────────────────── */}
+        {/* ── Missing Assets — only show if any ───────── */}
         {missingAssets.length > 0 && (
           <section className={styles.section} aria-labelledby="missing-heading">
             <h2 id="missing-heading" className={styles.sectionTitle}>Missing Assets</h2>

@@ -9,8 +9,6 @@ export const student = {
   nameZh: '安睿祺',
   institution: 'National Formosa University',
   institutionZh: '國立虎尾科技大學',
-  program: 'Academic Project Submission',
-  email: null, // Add if authorized
 }
 
 export const projects = [
@@ -184,10 +182,8 @@ export const projects = [
       filename: 'app-debug.apk',
       path: 'https://drive.usercontent.google.com/download?id=18eerX9t0YE7bSqiHu_-BG1tKWSoYPTHz&export=download&confirm=t',
       available: true,
-      version: 'Debug',
       sizeMB: 277.5,
       minAndroid: '5.0',
-      note: 'Hosted on Google Drive.',
     },
   },
 ]

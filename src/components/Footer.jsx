@@ -23,7 +23,7 @@ export default function Footer() {
         </nav>
 
         <p className={styles.note}>
-          Academic Project Submission Portal
+          Academic Project Submission Portal · 2026
         </p>
       </div>
     </footer>
